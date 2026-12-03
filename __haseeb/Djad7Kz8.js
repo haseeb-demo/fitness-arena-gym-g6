@@ -1,0 +1,1 @@
+import{At as e,Zt as t,rt as n,un as r,yn as i}from"#entry";import{t as a}from"./CRDjJHwN.js";import o from"./Bk3HS8hZ.js";var s={__name:`ProseWarning`,setup(s){let c=n();return(n,s)=>(t(),e(o,{color:`warning`,icon:i(c).ui.icons.warning},{default:r(()=>[a(n.$slots,`default`,{mdcUnwrap:`p`})]),_:3},8,[`icon`]))}};export{s as default};

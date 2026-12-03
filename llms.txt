@@ -1,0 +1,9 @@
+# /Fitness Arena Gym G6/
+
+Canonical Origin: https:///fitness-arena-gym-g6/fitness-arena-gym-g6
+
+## LLM Resources
+
+- [Full Content](https:///fitness-arena-gym-g6/fitness-arena-gym-g6/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https:///fitness-arena-gym-g6/fitness-arena-gym-g6/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https:///fitness-arena-gym-g6/fitness-arena-gym-g6/robots.txt): Crawler rules and permissions.
